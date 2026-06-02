@@ -19,9 +19,4 @@ Analisar como diferentes comportamentos afetam o nível de caos em um ambiente c
 - Estruturas de Dados
 - Estatística Descritiva
 
-## Como executar
-
-pip install -r requirements.txt
-
-python main.py
 
